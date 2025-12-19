@@ -1,6 +1,6 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import ScrollTest from '@/views/ScrollTest.vue'
-import RankingView from '@/views/RankingView.vue'
+import SimpleRankingView from '@/views/SimpleRankingView.vue'
 import LoginView from '@/views/LoginView.vue'
 import AddBookView from '@/views/AddBookView.vue'
 
@@ -10,7 +10,7 @@ const router = createRouter({
     {
       path: '/',
       name: 'ranking',
-      component: RankingView
+      component: SimpleRankingView
     },
     {
       path: '/test',
