@@ -1,16 +1,23 @@
 import { createRouter, createWebHistory } from 'vue-router'
+import MinimalBookList from '@/views/MinimalBookList.vue'
+import BasicTest from '@/views/BasicTest.vue'
 import ScrollTest from '@/views/ScrollTest.vue'
 import SimpleRankingView from '@/views/SimpleRankingView.vue'
 import LoginView from '@/views/LoginView.vue'
 import AddBookView from '@/views/AddBookView.vue'
 
 const router = createRouter({
-  history: createWebHistory(),
+  history: createWebHistory('/book_rank/'),
   routes: [
     {
       path: '/',
-      name: 'ranking',
+      name: 'books',
       component: SimpleRankingView
+    },
+    {
+      path: '/basic',
+      name: 'basic',
+      component: BasicTest
     },
     {
       path: '/test',

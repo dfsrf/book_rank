@@ -1,0 +1,25 @@
+🚀 图书排行榜应用启动说明
+
+方法1: 使用PowerShell脚本（推荐）
+1. 右键点击 start.ps1 文件
+2. 选择 "使用PowerShell运行"
+3. 按A允许脚本执行
+
+方法2: 手动启动
+1. 打开PowerShell（Win+X -> Windows PowerShell）
+2. 切换到项目目录: cd "C:\Users\Admin\Desktop\前端考核\book-rank"
+3. 运行命令: npm run dev
+
+方法3: 使用批处理文件
+1. 双击 "启动应用.bat" 文件
+
+启动成功后访问:
+🌐 http://localhost:5173
+
+应用功能:
+✅ 用户登录注册
+✅ 系统图书投票（每人每天5票）
+✅ 用户添加图书
+✅ 收藏功能
+✅ 搜索排序
+✅ 响应式设计

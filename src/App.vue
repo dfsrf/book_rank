@@ -5,12 +5,7 @@
 </template>
 
 <script setup lang="ts">
-import { onMounted } from 'vue'
-
-onMounted(() => {
-  // 确保应用启动时滚动到顶部
-  window.scrollTo(0, 0)
-})
+console.log('App.vue 加载')
 </script>
 
 <style>
@@ -20,18 +15,11 @@ onMounted(() => {
   box-sizing: border-box;
 }
 
-html {
-  height: 100%;
-  overflow-x: hidden;
-}
-
-body {
+html, body {
   margin: 0;
   padding: 0;
   width: 100%;
-  min-height: 100%;
-  overflow-x: hidden;
-  overflow-y: scroll;
+  height: 100%;
 }
 
 #app {
